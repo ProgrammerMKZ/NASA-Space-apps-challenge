@@ -1,0 +1,58 @@
+/* Additional custom styles for the exoplanet detection app */
+
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 4rem 0;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+.prediction-result {
+    border-left: 4px solid #28a745;
+    background-color: #f8f9fa;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.model-stats {
+    background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.loading {
+    display: none;
+}
+
+.confidence-bar {
+    height: 20px;
+    background: linear-gradient(90deg, #dc3545, #ffc107, #28a745);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.confidence-indicator {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
